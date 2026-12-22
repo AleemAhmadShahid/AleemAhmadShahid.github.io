@@ -2,7 +2,7 @@
    YOUR DETAILS: everything personal on the page is in this one block.
    Pictures: put the file in the images folder and write its path here.
    Resume: put resume.pdf beside index.html and set resume to "resume.pdf".
-   Leave a link empty ("") until you have it. A project's Code and Demo
+   Leave a link empty ("") until you have it. A project's GitHub and Demo
    buttons stay hidden until you fill in code and demo. The same goes for
    the Phone card and phone.
    ===================================================================== */
@@ -42,7 +42,7 @@ const CONTENT = {
       tags: ["Machine Learning", "Natural Language Processing", "Data Structures & Algorithms", "Web Engineering", "Software Design", "Data Warehouse & Mining"] }
   ],
   projects: [
-    { title: "Social Media Marketing Bot", image: "images/marketing-bot.svg", code: "", demo: "",
+    { title: "Social Media Marketing Bot", image: "images/marketing-bot.svg", code: "https://github.com/AleemAhmadShahid/social-media-marketing-bot", demo: "",
       text: "Turns marketing emails into vertical video reels using an AI agent, Remotion and text-to-speech. Reels are approved in a React front end, then posted automatically to Instagram and Facebook through the Meta Graph API.",
       tags: ["TypeScript", "React", "Remotion", "Node.js", "MongoDB", "Redis"] },
     { title: "Remote Teamwork Administrator", image: "images/teamwork.svg", code: "https://github.com/AleemAhmadShahid/RTA", demo: "",

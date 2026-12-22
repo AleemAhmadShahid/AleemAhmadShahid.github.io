@@ -23,9 +23,9 @@ const entry = (i, title, org, e) => `<article class="card job"><header><div><h3>
   <div class="when"><span>${icon('calendar')}${e.dates}</span><span>${icon('map-pin')}${e.place}</span></div></header><p>${e.text}</p>${tags(e.tags, 1)}</article>`;
 $('jobs').innerHTML = C.jobs.map(j => entry('briefcase', j.role, j.company, j)).join('');
 $('schools').innerHTML = C.education.map(s => entry('graduation-cap', s.degree, s.school, s)).join('');
-/* Code and Demo show only when the project has that link. */
+/* GitHub and Demo show only when the project has that link. */
 const projectLinks = p => {
-  const b = (p.code ? link(p.code, '', 'btn sm out', icon('github') + 'Code') : '') + (p.demo ? link(p.demo, '', 'btn sm', icon('external-link') + 'Demo') : '');
+  const b = (p.code ? link(p.code, '', 'btn sm out', icon('github') + 'GitHub') : '') + (p.demo ? link(p.demo, '', 'btn sm', icon('external-link') + 'Demo') : '');
   return b && `<div class="go">${b}</div>`;
 };
 $('projgrid').innerHTML = C.projects.map(p => `<article class="card proj"><div class="shot"><img src="${p.image}" alt="${p.title}"></div>
