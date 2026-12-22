@@ -1,0 +1,10 @@
+<svg width="640" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a release pipeline">
+    <rect width="640" height="360" fill="#553bb5"/><path d="M0 0h260L90 360H0z" fill="#8a74dc"/><path d="M260 0h70L160 360H90z" fill="#6f56cd"/>
+    <path d="M316 0h12v360h-12z" fill="#b9b2dc"/><path d="M324 0h4v360h-4z" fill="#8f86bd"/><path d="M74 92h452v234H74z" fill="#3b2790" opacity=".55"/>
+    <rect x="96" y="54" width="448" height="252" rx="18" fill="#c9c5d8"/><rect x="96" y="54" width="448" height="244" rx="18" fill="#e6e3f0"/>
+    <rect x="114" y="70" width="412" height="34" rx="8" fill="#2c2937"/><circle cx="134" cy="87" r="5.500" fill="#e47d6d"/><circle cx="152" cy="87" r="5.500" fill="#e8c465"/><circle cx="170" cy="87" r="5.500" fill="#7ec98f"/><rect x="194" y="81" width="150" height="12" rx="6" fill="#454055"/>
+    <rect x="114" y="112" width="412" height="170" rx="8" fill="#24212e"/>
+    <path d="M160 166h320M268 166v62h104v-62" fill="none" stroke="#e5df86" stroke-width="5"/>
+    <g fill="#8fd3cf"><circle cx="162" cy="166" r="23"/><path d="M268 139l24 13v28l-24 13-24-13v-28z"/><rect x="348" y="143" width="48" height="46" rx="10"/><path d="M458 190a18 18 0 0 1-2-36 24 24 0 0 1 45-3 20 20 0 0 1 1 39z"/><rect x="296" y="210" width="48" height="36" rx="8" fill="#e8a06c"/></g>
+    <g fill="none" stroke="#24212e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="162" cy="166" r="8"/><path d="M268 166v26M268 166l-23-13M268 166l23-13" stroke-width="4"/><path d="M361 166l8 9 15-17M478 184v-20M469 172l9-9 9 9M310 228h20"/></g>
+    <rect x="134" y="260" width="372" height="8" rx="4" fill="#3b374a"/><rect x="134" y="260" width="292" height="8" rx="4" fill="#7ec98f"/></svg>

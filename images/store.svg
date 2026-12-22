@@ -1,0 +1,13 @@
+<svg width="640" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a shop checkout">
+    <defs><linearGradient id="sw" x2="1" y2="1"><stop stop-color="#f0e5d9"/><stop offset="1" stop-color="#d5bfa9"/></linearGradient><clipPath id="sc"><rect x="244" y="98" width="196" height="134" rx="5"/></clipPath></defs>
+    <rect width="640" height="360" fill="url(#sw)"/><path d="M380 0h150L340 262H160z" fill="#fff" opacity=".22"/>
+    <path d="M0 98h206v10H0z" fill="#a97a55"/><path d="M0 108h206l-8 12H0z" fill="#b59a80" opacity=".6"/>
+    <g><path d="M12 50h34v48H12z" fill="#fbf6ef"/><path d="M50 42h30v56H50z" fill="#d98f6a"/><path d="M84 54h36v44H84z" fill="#fbf6ef"/><path d="M124 46h28v52h-28z" fill="#8d9b84"/><path d="M156 58h36v40h-36z" fill="#e9c98f"/>
+    <path d="M38 50h8v48h-8zM72 42h8v56h-8zM112 54h8v44h-8zM145 46h7v52h-7zM184 58h8v40h-8z" opacity=".1"/></g>
+    <path d="M0 262h640v98H0z" fill="#eadfd2"/><path d="M0 254h640v16H0z" fill="#fffdf9"/><path d="M0 270h640v7H0z" opacity=".06"/>
+    <path d="M286 254h150l34 8H300z" opacity=".12"/><path d="M322 236h40l10 22h-60z" fill="#6d655e"/>
+    <rect x="232" y="86" width="220" height="158" rx="13" fill="#2b2724"/><g clip-path="url(#sc)"><path d="M244 98h196v134H244z" fill="#fffdfa"/><path d="M244 98h196v24H244z" fill="#c65d3b"/><path d="M254 106h44v8h-44z" fill="#fff"/>
+    <g fill="#eadfd2"><rect x="254" y="130" width="24" height="20" rx="4" fill="#d98f6a"/><rect x="254" y="155" width="24" height="20" rx="4" fill="#8d9b84"/><rect x="254" y="180" width="24" height="20" rx="4" fill="#e9c98f"/><path d="M286 134h54v5h-54zM286 159h40v5h-40zM286 184h60v5h-60z" fill="#a39687"/><path d="M286 143h32v4h-32zM286 168h26v4h-26zM286 193h36v4h-36z"/></g>
+    <path d="M364 122h76v110h-76z" fill="#f4ece2"/><path d="M374 134h34v5h-34zM374 146h50v4h-50zM374 156h44v4h-44z" fill="#b8a998"/><rect x="374" y="200" width="56" height="20" rx="5" fill="#c65d3b"/><path d="M388 208h28v4h-28z" fill="#fff"/></g>
+    <path d="M492 268h66l26 8h-84z" opacity=".12"/><rect x="484" y="130" width="78" height="142" rx="13" fill="#2b2724"/><rect x="490" y="137" width="66" height="128" rx="8" fill="#fffdfa"/><circle cx="523" cy="186" r="20" fill="#5f8a68"/><path d="M514 186l7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M503 220h40v6h-40zM510 233h26v5h-26z" fill="#c9bbaa"/>
+    <path d="M70 262h118l22 8H84z" opacity=".12"/><path d="M58 192h92v70H58z" fill="#cfa077"/><path d="M150 192l28-14v70l-28 14z" fill="#a97a55"/><path d="M58 192l28-14h92l-28 14z" fill="#e2bb95"/><path d="M96 192l27-14h16l-27 14v26H96z" fill="#f6ead9"/></svg>
